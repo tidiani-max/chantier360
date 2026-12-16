@@ -1,11 +1,14 @@
 # 🏗️ Chantier360
 ### AI-Assisted Construction Takeoff, Contract Analysis & Project Management Platform
 
-![Python](https://shields.io)
-![Django](https://shields.io)
-![React](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Claude AI](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="Django" />
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="Claude AI" />
+</p>
+
 
 
 > An AI-powered construction management and quantity takeoff platform built for contractors, engineers, and construction companies in Mali. Chantier360 streamlines building drawing estimation, contract analysis, project management, and team collaboration to improve site productivity and decision-making.
