@@ -1,17 +1,48 @@
+<div align="center">
+
 # 🏗️ Chantier360
+
 ### AI-Assisted Construction Takeoff, Contract Analysis & Project Management Platform
 
 <p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="Django" />
-  <img src="https://shields.io" alt="React" />
-  <img src="https://shields.io" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Claude_AI-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
 </p>
 
+<p>
+  <strong>Built for contractors, engineers, and construction firms in Mali 🇲🇱</strong><br/>
+  Streamlining quantity takeoffs, contract auditing, and site operations in one unified workspace.
+</p>
 
+[Features](#-features) • [Architecture](#-project-architecture) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [API Modules](#-main-api-modules) • [Roadmap](#-roadmap)
 
-> An AI-powered construction management and quantity takeoff platform built for contractors, engineers, and construction companies in Mali. Chantier360 streamlines building drawing estimation, contract analysis, project management, and team collaboration to improve site productivity and decision-making.
+</div>
+
+---
+
+## 📖 Overview
+
+**Chantier360** is an AI-powered construction management and quantity takeoff platform designed around Malian engineering workflows and reporting standards. By combining automated blueprint parsing with intelligent contract auditing, it eliminates manual estimation bottlenecks and keeps site teams aligned from pre-construction to handover.
+
+---
+
+## ✨ Features
+
+### 🧠 AI Intelligence
+* 📐 **Automated Quantity Takeoff** — Upload architectural and structural drawings to extract material quantities, equipment needs, and resource estimates via Claude AI.
+* 📄 **Smart Contract Auditing** — Parse construction agreements to automatically surface key deliverables, payment milestones, and high-risk clauses.
+
+### 🏗️ Site & Team Operations
+* 👷 **Centralized Project Management** — Coordinate multiple construction sites, timelines, and contractor assignments from a single hub.
+* 📊 **Real-Time Analytics & Tracking** — Monitor resource allocation, budget progress, and site milestones with visual dashboards.
+* 📁 **Document Version Control** — Maintain an organized, searchable repository for blueprints, revisions, and signed contracts.
+
+### 🔒 Security & Localization
+* 🔐 **Multi-Provider Authentication** — Secure access via Google OAuth 2.0, Email OTP verification, and automated SendGrid password recovery.
+* 🇲🇱 **Tailored for Mali** — Structured to match local construction workflows, regional reporting formats, and industry practices.
 
 ---
 
@@ -39,119 +70,3 @@
      │     PostgreSQL      │        │  Anthropic Claude   │
      │ (Projects & Bills)  │        │   & SendGrid APIs   │
      └─────────────────────┘        └─────────────────────┘
-```
-
-The repository is organized into two main applications:
-
-- **`backend/`**: Built with Django & Django REST Framework. Handles authentication, project management, AI building drawing takeoff estimation, AI contract analysis, email verification, database operations, and REST APIs.
-- **`frontend/`**: Built with React. Provides a modern dashboard for project management, drawing and contract uploads, takeoff review, analytics, and user administration.
-
----
-
-## ✨ Features
-
-- 📐 **AI Building Drawing & Takeoff Estimation** — Automated analysis of architectural and structural drawings with Claude AI to estimate materials, equipment, and resource requirements
-- 📄 **AI-Powered Contract Analysis** — Intelligent review of construction agreements with Claude AI to extract deliverables, milestones, and risk clauses
-- 👷 **Construction Project Management** — Centralized workflows for managing sites, schedules, and contractor teams
-- 🔐 **Secure Authentication** — Multi-provider login with Email OTP & Google OAuth
-- 📊 **Project Dashboards & Progress Tracking** — Real-time visibility into resource allocation and site milestones
-- 📁 **Drawing & Contract Storage** — Organized project document repository and version management
-- 📧 **Email Verification & Password Recovery** — Automated transactional emails via SendGrid
-- 🇲🇱 **Tailored for the Malian Construction Industry** — Built around local engineering workflows and reporting standards
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend** | Python 3.11+, Django, Django REST Framework |
-| **Frontend** | React, JavaScript, Axios, CSS |
-| **Database** | PostgreSQL |
-| **AI & Integrations** | Anthropic Claude API, Google OAuth 2.0, SendGrid |
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Python 3.11+
-- Node.js 18+
-- PostgreSQL
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/tidiani-max/chantier360.git
-cd chantier360
-```
-
-### Backend
-
-```bash
-cd backend
-
-python -m venv venv
-source venv/bin/activate
-
-pip install -r requirements.txt
-
-cp .env.example .env
-
-python manage.py migrate
-
-python manage.py runserver
-```
-
-### Frontend
-
-```bash
-cd frontend
-
-npm install
-
-npm start
-```
-
----
-
-## 🔑 Environment Variables
-
-Create a `.env` file inside the `backend` directory.
-
-Required services include:
-
-- Anthropic Claude API
-- SendGrid
-- Google OAuth (optional)
-
-Refer to `.env.example` for the complete configuration.
-
----
-
-## 📡 Main API Modules
-
-- **Authentication** — Google OAuth 2.0, Email OTP, password recovery
-- **Projects** — Site creation, timelines, team workflows
-- **Building Drawings & Takeoff Estimation** — Blueprint ingestion, material, equipment, and resource estimation
-- **Contracts & AI Analysis** — Contract upload, automated clause and risk extraction
-- **User Profiles** — Role-based access and organization settings
-
----
-
-## 🗺️ Roadmap
-
-- PDF & Word takeoff report generation
-- Project progress monitoring
-- Advanced analytics dashboard
-- Team collaboration
-- Mobile application
-
----
-
-## 📄 License
-
-This project is intended for educational and commercial use.
