@@ -1,5 +1,5 @@
 # 🏗️ Chantier360
-### AI-Powered Construction Takeoff, Contract Intelligence & Project Management
+### AI Powered Construction Takeoff, Contract Intelligence & Project Management
 
 <div align="center">
 
